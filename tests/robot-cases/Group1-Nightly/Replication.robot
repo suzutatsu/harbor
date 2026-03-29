@@ -273,6 +273,9 @@ Test Case - Replication Of Push Images to DockerHub Triggered By Event
 #Test Case - Replication Of Push Images to Google-GCR Triggered By Event
     #Body Of Replication Of Push Images to Registry Triggered By Event  google-gcr  gcr.io  ${null}  ${gcr_ac_key}  eminent-nation-87317/harbor-nightly-replication
 
+Test Case - Replication Of Push Images to Google-GAR Triggered By Event
+    Body Of Replication Of Push Images to Registry Triggered By Event  google-gar  pkg.dev  ${null}  ${gar_ac_key}  eminent-nation-87317/harbor-nightly-replication
+
 Test Case - Replication Of Push Images to AWS-ECR Triggered By Event
     Body Of Replication Of Push Images to Registry Triggered By Event  aws-ecr  us-east-2  ${ecr_ac_id}  ${ecr_ac_key}  harbor-nightly-replication
 
